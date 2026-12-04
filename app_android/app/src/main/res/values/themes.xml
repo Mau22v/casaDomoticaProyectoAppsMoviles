@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Proyecto" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primario</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/primario_contenedor</item>
+        <item name="colorOnPrimaryContainer">@color/en_primario_contenedor</item>
+        <item name="colorSecondary">@color/secundario</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/primario_contenedor</item>
+        <item name="colorOnSecondaryContainer">@color/en_primario_contenedor</item>
+        <item name="colorError">@color/estado_error</item>
+        <item name="android:colorBackground">@color/fondo</item>
+        <item name="colorSurface">@color/superficie</item>
+        <item name="colorOnSurface">@color/texto</item>
+        <item name="colorOnSurfaceVariant">@color/texto_secundario</item>
+        <item name="colorOutline">@color/borde</item>
+        <item name="android:windowBackground">@color/fondo</item>
+        <item name="android:statusBarColor">@color/fondo</item>
+        <item name="android:navigationBarColor">@color/fondo</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="materialButtonStyle">@style/Proyecto.Boton</item>
+        <item name="textInputStyle">@style/Proyecto.Campo</item>
+        <item name="materialCardViewStyle">@style/Proyecto.Tarjeta</item>
+    </style>
+
+    <!-- Login: fondo azul marino con íconos claros en las barras del sistema -->
+    <style name="Theme.Proyecto.Login">
+        <item name="android:windowBackground">@color/login_azul_oscuro</item>
+        <item name="android:statusBarColor">@color/login_azul</item>
+        <item name="android:navigationBarColor">@color/login_azul_oscuro</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+
+    <!-- Dentro de la tarjeta del login los acentos usan el azul marino -->
+    <style name="ThemeOverlay.Proyecto.Login" parent="ThemeOverlay.Material3">
+        <item name="colorPrimary">@color/login_azul</item>
+        <item name="colorOnPrimary">@color/white</item>
+    </style>
+
+    <!-- Estilo base para los estilos Proyecto.* -->
+    <style name="Proyecto" />
+
+    <!-- Botones -->
+    <style name="Proyecto.Boton" parent="Widget.Material3.Button">
+        <item name="android:minHeight">56dp</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+
+    <style name="Proyecto.Boton.Tonal" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:minHeight">56dp</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+
+    <style name="Proyecto.Boton.Texto" parent="Widget.Material3.Button.TextButton">
+        <item name="android:minHeight">48dp</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="Proyecto.Boton.Peligro" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">56dp</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/estado_error</item>
+        <item name="strokeColor">@color/estado_error</item>
+        <item name="rippleColor">@color/estado_error_fondo</item>
+    </style>
+
+    <!-- Mosaico del menú principal -->
+    <style name="Proyecto.Boton.Mosaico" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">128dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="cornerRadius">24dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:lineSpacingExtra">6dp</item>
+        <item name="android:textColor">@color/texto</item>
+    </style>
+
+    <!-- Campos de texto -->
+    <style name="Proyecto.Campo" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">14dp</item>
+        <item name="boxCornerRadiusTopEnd">14dp</item>
+        <item name="boxCornerRadiusBottomStart">14dp</item>
+        <item name="boxCornerRadiusBottomEnd">14dp</item>
+        <item name="boxBackgroundColor">@color/superficie</item>
+    </style>
+
+    <!-- Tarjetas -->
+    <style name="Proyecto.Tarjeta" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardBackgroundColor">@color/superficie</item>
+        <item name="strokeColor">@color/borde_tarjeta</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <!-- Textos -->
+    <style name="Proyecto.Titulo">
+        <item name="android:textSize">26sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/texto</item>
+    </style>
+
+    <style name="Proyecto.Subtitulo">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/texto_secundario</item>
+    </style>
+
+    <style name="Proyecto.Seccion">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textColor">@color/texto_secundario</item>
+    </style>
+
+    <style name="Proyecto.Etiqueta">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/texto_secundario</item>
+    </style>
+
+    <style name="Proyecto.Valor">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/texto</item>
+    </style>
+
+    <!-- Ícono circular con emoji -->
+    <style name="Proyecto.Icono">
+        <item name="android:layout_width">44dp</item>
+        <item name="android:layout_height">44dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:background">@drawable/bg_circulo</item>
+        <item name="android:importantForAccessibility">no</item>
+    </style>
+
+    <!-- Segmento Automático / Manual -->
+    <style name="Proyecto.Segmento">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:button">@null</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:background">@drawable/bg_segmento</item>
+        <item name="android:textColor">@color/texto_segmento</item>
+    </style>
+
+    <!-- Insignia de estado -->
+    <style name="Proyecto.Insignia">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/bg_insignia</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:paddingTop">5dp</item>
+        <item name="android:paddingBottom">5dp</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

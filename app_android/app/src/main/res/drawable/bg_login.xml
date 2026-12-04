@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fondo del login: degradado azul marino de arriba hacia abajo -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:angle="270"
+        android:startColor="@color/login_azul"
+        android:centerColor="@color/login_azul_medio"
+        android:endColor="@color/login_azul_oscuro"
+        android:type="linear" />
+</shape>
